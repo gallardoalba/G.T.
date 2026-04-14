@@ -1,8 +1,16 @@
 ## Bioinformatics Group Freiburg group talk
 
-Galaxy pipeline for the identification of non-canonical ORFs and their potential biological function.
+Galaxy pipeline for the identification of non-canonical ORFs and their potential biological function [[link](https://gallardoalba.github.io/group-talk-2023/)].
 
-![alt text](https://github.com/gallardoalba/group-talk-2023/blob/fa4557b3a6ca9a50818b44c2a3106b2b661709de/img/scientist.jpg)
+**Keyboard shortcuts**
+
+- SPACE: move betwee slides
+- CAPSLOCK: laser pointer
+- Key O: slides overview
+- Key S: speaker notes
+- Key F: full screen
+- Key M: contents menu
+
 
 ### References
 
@@ -26,16 +34,3 @@ Vitting-Seerup, K., & Sandelin, A. (2019). IsoformSwitchAnalyzeR: analysis of ch
 
 Wright, B. W., Yi, Z., Weissman, J. S., & Chen, J. (2022). The dark proteome: translation from noncanonical open reading frames. Trends in Cell Biology, 32(3), 243-258.
 
-### Template for creating slides in reveal.js
-
-The reveal.js framework comes with a broad range of features including nested slides, Markdown support, PDF export, speaker notes, LaTeX support and syntax highlighted code.
-
-You can find the full documentation about the features it provides in [revealjs.com](https://revealjs.com/). 
-
-Keyboard shortcuts
-- CAPSLOCK: laser pointer
-- SPACE: move betwee slides
-- Key O: slides overview
-- Key S: speaker notes
-- Key F: full screen
-- Key M: contents menu
