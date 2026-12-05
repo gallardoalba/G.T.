@@ -1,6 +1,6 @@
 ## Bioinformatics Group Freiburg group talk
 
-Galaxy pipeline for the identification of non-canonical ORFs and their potential biological function [[link](https://gallardoalba.github.io/group-talk-2023/)].
+Galaxy pipeline for the identification of non-canonical ORFs and their potential biological function [[link](https://gallardoalba.github.io/G.T.)].
 
 **Keyboard shortcuts**
 
